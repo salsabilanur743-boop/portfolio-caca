@@ -1,0 +1,6 @@
+{
+  "name": "Zalifa - Modern Cultivation",
+  "description": "Portfolio Zalifa - Membudidayakan Masa Depan Pertanian. Exploring ancestral agricultural wisdom and modern cultivation technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
